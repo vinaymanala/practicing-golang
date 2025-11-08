@@ -1,3 +1,3 @@
 # Practicing Golang
 
-Here I upload and learn golang code.
+Here I upload and learn golang.
